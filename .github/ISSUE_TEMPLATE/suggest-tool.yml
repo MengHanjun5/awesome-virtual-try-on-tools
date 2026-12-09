@@ -1,0 +1,52 @@
+name: Suggest a tool
+description: Submit an online virtual try-on tool for review.
+title: 'Suggest tool: '
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Product name
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Official tool URL
+      description: Link to the browser tool or official interactive demo.
+    validations:
+      required: true
+  - type: dropdown
+    id: categories
+    attributes:
+      label: Try-on categories
+      multiple: true
+      options:
+        - Clothing
+        - Glasses
+        - Jewelry
+        - Hairstyle and hair color
+        - Makeup
+        - All-in-one
+    validations:
+      required: true
+  - type: textarea
+    id: verification
+    attributes:
+      label: Feature and access details
+      description: Describe the available try-on, how you accessed it, the check date, pricing, and registration. Use Unknown for details you could not verify.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Official sources
+      description: Include supporting pricing, help, or product pages where available.
+    validations:
+      required: true
+  - type: input
+    id: relationship
+    attributes:
+      label: Relationship to the tool
+      description: Disclose any affiliation or write None.
+    validations:
+      required: true

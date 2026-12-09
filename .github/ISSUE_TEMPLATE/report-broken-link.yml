@@ -1,0 +1,22 @@
+name: Report a broken link
+description: Report a dead, redirected, or inaccessible tool page.
+title: 'Report link: '
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Listed tool URL
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened?
+      description: Include the date of your check and the error message, HTTP status, or redirect destination if available.
+    validations:
+      required: true
+  - type: input
+    id: replacement
+    attributes:
+      label: Verified official replacement URL
+      description: Include an official link if you found one that works.
